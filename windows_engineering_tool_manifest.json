@@ -1,0 +1,1994 @@
+[
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "accelerate",
+    "Purpose": "PyTorch library for distributed training",
+    "Primary Use Case": "Scale training across GPUs/TPUs with minimal code changes",
+    "InstallMethod": "pip",
+    "PackageName": "accelerate"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "ComfyUI",
+    "Purpose": "Node-based UI for Stable Diffusion workflows",
+    "Primary Use Case": "Visual prompt engineering, custom image generation pipelines",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "Hugging Face Hub",
+    "Purpose": "Model/dataset hosting & versioning",
+    "Primary Use Case": "Share, discover, and version ML models & datasets",
+    "InstallMethod": "pip",
+    "PackageName": "huggingface_hub"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "Hugging Face Transformers",
+    "Purpose": "Pretrained NLP/CV model library",
+    "Primary Use Case": "Rapid prototyping with BERT, Llama, Whisper, etc.",
+    "InstallMethod": "pip",
+    "PackageName": "transformers"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "LM Studio",
+    "Purpose": "Local LLM inference GUI",
+    "Primary Use Case": "Run quantized models offline for testing/privacy",
+    "InstallMethod": "winget",
+    "PackageName": "ElementLabs.LMStudio"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "NumPy",
+    "Purpose": "Numerical computing foundation",
+    "Primary Use Case": "Array operations, linear algebra, data preprocessing",
+    "InstallMethod": "pip",
+    "PackageName": "numpy"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "OpenCV Python",
+    "Purpose": "Computer vision library",
+    "Primary Use Case": "Image/video processing, object detection, augmentation",
+    "InstallMethod": "pip",
+    "PackageName": "opencv-python"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "Pillow",
+    "Purpose": "Image processing library",
+    "Primary Use Case": "Format conversion, resizing, basic manipulations",
+    "InstallMethod": "pip",
+    "PackageName": "Pillow"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "protobuf",
+    "Purpose": "Google's serialization format",
+    "Primary Use Case": "Model metadata, inter-service communication, ONNX support",
+    "InstallMethod": "pip",
+    "PackageName": "protobuf"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "PyTorch",
+    "Purpose": "Deep learning framework",
+    "Primary Use Case": "Model training, research, production inference",
+    "InstallMethod": "pip",
+    "PackageName": "torch"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "safetensors",
+    "Purpose": "Safe tensor serialization format",
+    "Primary Use Case": "Secure, fast model weight loading (alternative to pickle)",
+    "InstallMethod": "pip",
+    "PackageName": "safetensors"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "SciPy",
+    "Purpose": "Scientific computing library",
+    "Primary Use Case": "Optimization, statistics, signal processing",
+    "InstallMethod": "pip",
+    "PackageName": "scipy"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "sentencepiece",
+    "Purpose": "Tokenization library",
+    "Primary Use Case": "Language-agnostic subword tokenization for LLMs",
+    "InstallMethod": "pip",
+    "PackageName": "sentencepiece"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "tokenizers",
+    "Purpose": "Hugging Face fast tokenizers",
+    "Primary Use Case": "High-performance text preprocessing for transformers",
+    "InstallMethod": "pip",
+    "PackageName": "tokenizers"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "torchaudio",
+    "Purpose": "Audio processing for PyTorch",
+    "Primary Use Case": "Speech recognition, audio augmentation, waveform handling",
+    "InstallMethod": "pip",
+    "PackageName": "torchaudio"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "torchvision",
+    "Purpose": "Computer vision for PyTorch",
+    "Primary Use Case": "Pretrained CNNs, transforms, dataset loaders",
+    "InstallMethod": "pip",
+    "PackageName": "torchvision"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "azure-ai-ml",
+    "Purpose": "Azure ML v2 SDK",
+    "Primary Use Case": "Submit jobs, register models, deploy endpoints programmatically",
+    "InstallMethod": "pip",
+    "PackageName": "azure-ai-ml"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "azure-ai-inference",
+    "Purpose": "Azure AI Studio client",
+    "Primary Use Case": "Call deployed LLMs/vision models from local scripts",
+    "InstallMethod": "pip",
+    "PackageName": "azure-ai-inference"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "ONNX Runtime",
+    "Purpose": "Cross-platform inference engine",
+    "Primary Use Case": "Optimized model deployment to Azure with quantization",
+    "InstallMethod": "pip",
+    "PackageName": "onnxruntime"
+  },
+  {
+    "Category": "AI / Local Model Tooling",
+    "Tool": "MLflow",
+    "Purpose": "Experiment tracking & model registry",
+    "Primary Use Case": "Log metrics, compare runs, promote models across environments",
+    "InstallMethod": "pip",
+    "PackageName": "mlflow"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Edge WebView2 Runtime",
+    "Purpose": "Embed Chromium in Windows apps",
+    "Primary Use Case": "Test hybrid desktop/web applications",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.EdgeWebView2Runtime"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Fiddler Classic",
+    "Purpose": "HTTP/HTTPS debugging proxy",
+    "Primary Use Case": "Inspect, modify, replay web traffic for debugging",
+    "InstallMethod": "winget",
+    "PackageName": "Telerik.Fiddler.Classic"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Fiddler Everywhere",
+    "Purpose": "Cross-platform Fiddler",
+    "Primary Use Case": "Modern UI, team collaboration, automated testing",
+    "InstallMethod": "winget",
+    "PackageName": "Telerik.Fiddler.Everywhere"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Firefox",
+    "Purpose": "Open-source browser",
+    "Primary Use Case": "Cross-browser compatibility testing, privacy-focused dev",
+    "InstallMethod": "winget",
+    "PackageName": "Mozilla.Firefox"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Google Chrome",
+    "Purpose": "Chromium browser",
+    "Primary Use Case": "DevTools debugging, Lighthouse audits, extension testing",
+    "InstallMethod": "winget",
+    "PackageName": "Google.Chrome"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Microsoft Edge",
+    "Purpose": "Chromium-based browser",
+    "Primary Use Case": "IE mode testing, Azure AD integration validation",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.Edge"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Postman",
+    "Purpose": "API client & testing platform",
+    "Primary Use Case": "REST/GraphQL testing, collection automation, mock servers",
+    "InstallMethod": "winget",
+    "PackageName": "Postman.Postman"
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Service Bus Explorer",
+    "Purpose": "Azure Service Bus GUI/CLI",
+    "Primary Use Case": "Test queues/topics, dead-letter handling, session messaging",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Browser / Web Testing",
+    "Tool": "Azure API Management Tools",
+    "Purpose": "APIM policy testing",
+    "Primary Use Case": "Validate JWT, rate limiting, transformation policies locally",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "AWS CLI",
+    "Purpose": "Amazon Web Services command interface",
+    "Primary Use Case": "Multi-cloud management, cross-provider scripting",
+    "InstallMethod": "winget",
+    "PackageName": "Amazon.AWSCLI"
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "AWS Tools for PowerShell",
+    "Purpose": "AWS automation via PowerShell",
+    "Primary Use Case": "Windows-centric cloud automation workflows",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "AWS.Tools.Installer"
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Azure CLI",
+    "Purpose": "Microsoft Azure command interface",
+    "Primary Use Case": "Resource management, deployment scripting, automation",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.AzureCLI"
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Google Cloud CLI Components",
+    "Purpose": "GCP command-line tools",
+    "Primary Use Case": "Multi-cloud strategy, GKE management, BigQuery ops",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Google Cloud SDK",
+    "Purpose": "Full GCP development kit",
+    "Primary Use Case": "App Engine, Cloud Functions, local emulation",
+    "InstallMethod": "winget",
+    "PackageName": "Google.CloudSDK"
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Kubernetes Context Tools",
+    "Purpose": "kubectl config/namespace management",
+    "Primary Use Case": "Switch between clusters, manage RBAC, debug pods",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Terraform Providers",
+    "Purpose": "IaC provider plugins",
+    "Primary Use Case": "Provision resources across Azure/AWS/GCP declaratively",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Azure Bicep CLI",
+    "Purpose": "Native Azure IaC DSL",
+    "Primary Use Case": "Cleaner, modular deployments vs raw ARM JSON",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.Bicep"
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Azure Developer CLI (azd)",
+    "Purpose": "End-to-end dev workflow",
+    "Primary Use Case": "Scaffold, build, deploy full-stack apps to Azure",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.Azd"
+  },
+  {
+    "Category": "Cloud CLI Tooling",
+    "Tool": "Azure DevOps CLI Extension",
+    "Purpose": "Manage DevOps from CLI",
+    "Primary Use Case": "Script pipelines, repos, boards, PR policies",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Compression / File Utilities",
+    "Tool": "7-Zip",
+    "Purpose": "Open-source archive utility",
+    "Primary Use Case": "High-compression backups, encrypted archives",
+    "InstallMethod": "winget",
+    "PackageName": "7zip.7zip"
+  },
+  {
+    "Category": "Compression / File Utilities",
+    "Tool": "Everything",
+    "Purpose": "NTFS file search engine",
+    "Primary Use Case": "Instant file/folder discovery by name",
+    "InstallMethod": "winget",
+    "PackageName": "voidtools.Everything"
+  },
+  {
+    "Category": "Compression / File Utilities",
+    "Tool": "Meld",
+    "Purpose": "Visual diff/merge tool",
+    "Primary Use Case": "Code review, config file comparison, merge conflicts",
+    "InstallMethod": "winget",
+    "PackageName": "Meld.Meld"
+  },
+  {
+    "Category": "Compression / File Utilities",
+    "Tool": "Notepad++",
+    "Purpose": "Advanced text editor",
+    "Primary Use Case": "Quick edits, regex search, syntax highlighting",
+    "InstallMethod": "winget",
+    "PackageName": "Notepad++.Notepad++"
+  },
+  {
+    "Category": "Compression / File Utilities",
+    "Tool": "WinMerge",
+    "Purpose": "File/folder comparison",
+    "Primary Use Case": "Directory sync validation, patch creation",
+    "InstallMethod": "winget",
+    "PackageName": "WinMerge.WinMerge"
+  },
+  {
+    "Category": "Compression / File Utilities",
+    "Tool": "WinRAR",
+    "Purpose": "RAR archive format support",
+    "Primary Use Case": "Legacy archive compatibility, multi-volume extracts",
+    "InstallMethod": "winget",
+    "PackageName": "RARLab.WinRAR"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "Git",
+    "Purpose": "Distributed version control",
+    "Primary Use Case": "Source code management, branching, collaboration",
+    "InstallMethod": "winget",
+    "PackageName": "Git.Git"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "Node.js",
+    "Purpose": "JavaScript runtime",
+    "Primary Use Case": "Serverless functions, tooling, full-stack development",
+    "InstallMethod": "winget",
+    "PackageName": "OpenJS.NodeJS.LTS"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "npm",
+    "Purpose": "Node package manager",
+    "Primary Use Case": "Dependency management for JS/TS projects",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "npx",
+    "Purpose": "Execute npm packages",
+    "Primary Use Case": "Run CLI tools without global install",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "pip",
+    "Purpose": "Python package installer",
+    "Primary Use Case": "Install/manage Python dependencies",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "Python",
+    "Purpose": "General-purpose language",
+    "Primary Use Case": "Scripting, data science, automation, backend services",
+    "InstallMethod": "winget",
+    "PackageName": "Python.Python.3.12"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "setuptools",
+    "Purpose": "Python package build system",
+    "Primary Use Case": "Create distributable Python wheels/eggs",
+    "InstallMethod": "pip",
+    "PackageName": "setuptools"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "venv",
+    "Purpose": "Python virtual environments",
+    "Primary Use Case": "Isolate project dependencies per application",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "virtualenv",
+    "Purpose": "Legacy venv alternative",
+    "Primary Use Case": "Multi-Python version support, legacy project compatibility",
+    "InstallMethod": "pip",
+    "PackageName": "virtualenv"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "Visual Studio Code",
+    "Purpose": "Extensible code editor",
+    "Primary Use Case": "Primary IDE with Azure/Python/DevOps extensions",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.VisualStudioCode"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "wheel",
+    "Purpose": "Python binary distribution format",
+    "Primary Use Case": "Faster installs, pre-compiled C extensions",
+    "InstallMethod": "pip",
+    "PackageName": "wheel"
+  },
+  {
+    "Category": "Core Development Tools",
+    "Tool": "Yarn",
+    "Purpose": "Alternative Node package manager",
+    "Primary Use Case": "Deterministic installs, workspace monorepos",
+    "InstallMethod": "npm",
+    "PackageName": "yarn"
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": ".NET Desktop Runtime",
+    "Purpose": "Run .NET desktop applications",
+    "Primary Use Case": "Execute WPF/WinForms tools, internal utilities",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": ".NET SDK",
+    "Purpose": "Build .NET applications",
+    "Primary Use Case": "Develop APIs, Azure Functions, CLI tools in C#/F#",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "Chocolatey",
+    "Purpose": "Windows package manager",
+    "Primary Use Case": "Automated software installation, environment bootstrap",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "Git Credential Manager",
+    "Purpose": "Secure Git auth helper",
+    "Primary Use Case": "Seamless Azure DevOps/GitHub auth without token management",
+    "InstallMethod": "winget",
+    "PackageName": "GitHub.GitCredentialManager"
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "Microsoft Visual C++ Redistributable",
+    "Purpose": "Runtime libraries for C++ apps",
+    "Primary Use Case": "Support native dependencies in Python/Node tools",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "NuGet Package Provider",
+    "Purpose": ".NET package management",
+    "Primary Use Case": "Install/manage .NET libraries in PowerShell/VS",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "PowerShell 7",
+    "Purpose": "Cross-platform shell",
+    "Primary Use Case": "Modern scripting, Azure automation, cross-OS consistency",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.PowerShell"
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "Windows Package Manager / winget",
+    "Purpose": "Native Windows package manager",
+    "Primary Use Case": "Scripted installs, enterprise software deployment",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "Windows PowerShell 5.1",
+    "Purpose": "Legacy Windows shell",
+    "Primary Use Case": "Compatibility with older scripts/modules",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Core Platform / Shell",
+    "Tool": "Windows Terminal",
+    "Purpose": "Modern terminal host",
+    "Primary Use Case": "Tabbed interface, GPU rendering, profile management",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.WindowsTerminal"
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "Azure Data Studio",
+    "Purpose": "Cross-platform DB management",
+    "Primary Use Case": "Query Azure SQL, PostgreSQL, MySQL with extensions",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.AzureDataStudio"
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "ODBC Driver for SQL Server",
+    "Purpose": "Database connectivity",
+    "Primary Use Case": "Connect apps/tools to SQL Server/Azure SQL",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.msodbcsql.18"
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "SQL Server Management Studio",
+    "Purpose": "Full-featured SQL admin",
+    "Primary Use Case": "Database design, performance tuning, security management",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.SQLServerManagementStudio"
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "SQL Server PowerShell Module",
+    "Purpose": "Automate SQL Server tasks",
+    "Primary Use Case": "Script backups, deployments, permission audits",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "SqlServer"
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "SQLite",
+    "Purpose": "Embedded serverless database",
+    "Primary Use Case": "Local testing, mobile apps, lightweight data storage",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "SQLite Browser",
+    "Purpose": "GUI for SQLite databases",
+    "Primary Use Case": "Inspect, edit, export SQLite files without code",
+    "InstallMethod": "winget",
+    "PackageName": "DBBrowserForSQLite.DBBrowserForSQLite"
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "Azurite",
+    "Purpose": "Local Azure Storage emulator",
+    "Primary Use Case": "Develop/test Blob/Queue/Table code offline",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Database / Data Tools",
+    "Tool": "Azure Cosmos DB Emulator",
+    "Purpose": "Local Cosmos DB testing",
+    "Primary Use Case": "Validate partitioning, RU provisioning, change feed locally",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Cargo",
+    "Purpose": "Rust package manager & build system",
+    "Primary Use Case": "Compile Rust CLI tools, WASM modules, performance-critical code",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "CMake",
+    "Purpose": "Cross-platform build system generator",
+    "Primary Use Case": "Build C/C++ projects with consistent tooling across OS",
+    "InstallMethod": "winget",
+    "PackageName": "Kitware.CMake"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "GCC / MinGW-w64",
+    "Purpose": "GNU compiler collection for Windows",
+    "Primary Use Case": "Compile native extensions, cross-platform C/C++ code",
+    "InstallMethod": "winget",
+    "PackageName": "MSYS2.MSYS2"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Go",
+    "Purpose": "Compiled systems language",
+    "Primary Use Case": "Build high-performance CLI tools, microservices, operators",
+    "InstallMethod": "winget",
+    "PackageName": "GoLang.Go"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Gradle",
+    "Purpose": "Build automation for Java/Kotlin",
+    "Primary Use Case": "Android apps, JVM microservices, plugin-based builds",
+    "InstallMethod": "winget",
+    "PackageName": "Gradle.Gradle"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Java JDK",
+    "Purpose": "Java development kit",
+    "Primary Use Case": "Run Java-based tools, Kafka clients, Elasticsearch utilities",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.OpenJDK.21"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Make",
+    "Purpose": "Build automation via Makefiles",
+    "Primary Use Case": "Script complex build pipelines, cross-platform task runners",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Maven",
+    "Purpose": "Java project management & build",
+    "Primary Use Case": "Dependency management, standardized Java project structure",
+    "InstallMethod": "winget",
+    "PackageName": "Apache.Maven"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "MSBuild",
+    "Purpose": "Microsoft build platform",
+    "Primary Use Case": "Compile .NET solutions, customize build pipelines",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Ninja",
+    "Purpose": "Small build system focused on speed",
+    "Primary Use Case": "Fast incremental builds for large C++/Rust projects",
+    "InstallMethod": "winget",
+    "PackageName": "Ninja-build.Ninja"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Rust",
+    "Purpose": "Systems programming language",
+    "Primary Use Case": "Safe, performant CLI tools, WASM, infrastructure code",
+    "InstallMethod": "winget",
+    "PackageName": "Rustlang.Rustup"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Visual Studio Build Tools",
+    "Purpose": "MSVC compilers & libraries",
+    "Primary Use Case": "Build native Python extensions, C++ projects on Windows",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.VisualStudio.2022.BuildTools"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Windows SDK",
+    "Purpose": "Windows development headers/libraries",
+    "Primary Use Case": "Develop native Windows apps, access OS APIs",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Azure Functions Core Tools",
+    "Purpose": "Local Functions runtime",
+    "Primary Use Case": "Develop, test, debug serverless functions before cloud deploy",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Azure Static Web Apps CLI",
+    "Purpose": "Local SWA dev server",
+    "Primary Use Case": "Test JAMstack apps with auth/API mocking offline",
+    "InstallMethod": "npm",
+    "PackageName": "@azure/static-web-apps-cli"
+  },
+  {
+    "Category": "Developer Build Dependencies",
+    "Tool": "Dapr CLI",
+    "Purpose": "Distributed app runtime",
+    "Primary Use Case": "Build resilient microservices with local observability",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Ansible",
+    "Purpose": "Agentless configuration management",
+    "Primary Use Case": "Provision servers, enforce config state, ad-hoc tasks",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Docker CLI",
+    "Purpose": "Container management commands",
+    "Primary Use Case": "Build, run, inspect containers locally",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Docker Compose",
+    "Purpose": "Multi-container orchestration",
+    "Primary Use Case": "Define & run dev/test environments with dependencies",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Docker Desktop",
+    "Purpose": "GUI + engine for Docker",
+    "Primary Use Case": "Simplified container management, Kubernetes integration",
+    "InstallMethod": "winget",
+    "PackageName": "Docker.DockerDesktop"
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "GitLab",
+    "Purpose": "DevOps platform with CI/CD",
+    "Primary Use Case": "Source control, pipelines, container registry, issues",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "GitLab Runner",
+    "Purpose": "Execute GitLab CI jobs",
+    "Primary Use Case": "Self-hosted build agents for private pipelines",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "HashiCorp Vault CLI",
+    "Purpose": "Secrets management interface",
+    "Primary Use Case": "Inject secrets, manage PKI, audit access programmatically",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Helm",
+    "Purpose": "Kubernetes package manager",
+    "Primary Use Case": "Deploy, version, share complex K8s applications",
+    "InstallMethod": "winget",
+    "PackageName": "Helm.Helm"
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Kubernetes CLI / kubectl",
+    "Purpose": "K8s cluster management",
+    "Primary Use Case": "Deploy pods, debug services, manage RBAC",
+    "InstallMethod": "winget",
+    "PackageName": "Kubernetes.kubectl"
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "OpenSSH Client",
+    "Purpose": "Secure remote access",
+    "Primary Use Case": "SSH into Linux VMs, Azure Bastion, Git over SSH",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "OpenSSH Server",
+    "Purpose": "Accept incoming SSH connections",
+    "Primary Use Case": "Enable remote management of Windows dev boxes",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "OpenTofu",
+    "Purpose": "Open-source Terraform fork",
+    "Primary Use Case": "IaC with community governance, Azure provider support",
+    "InstallMethod": "winget",
+    "PackageName": "OpenTofu.Tofu"
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Terraform",
+    "Purpose": "Infrastructure as Code",
+    "Primary Use Case": "Declarative provisioning across multi-cloud environments",
+    "InstallMethod": "winget",
+    "PackageName": "Hashicorp.Terraform"
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Terraform LS",
+    "Purpose": "Language server for Terraform",
+    "Primary Use Case": "VS Code IntelliSense, validation, formatting for .tf files",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Azure Verified Modules",
+    "Purpose": "Pre-validated IaC modules",
+    "Primary Use Case": "Accelerate deployments with Microsoft-tested patterns",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "DevOps / Infrastructure",
+    "Tool": "Pulumi Azure Provider",
+    "Purpose": "IaC with general-purpose languages",
+    "Primary Use Case": "Use Python/TS/C# for infrastructure with full language features",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Documentation / Diagramming",
+    "Tool": "Draw.io Desktop",
+    "Purpose": "Free diagramming application",
+    "Primary Use Case": "Architecture diagrams, flowcharts, network maps",
+    "InstallMethod": "winget",
+    "PackageName": "JGraph.Draw"
+  },
+  {
+    "Category": "Documentation / Diagramming",
+    "Tool": "Graphviz",
+    "Purpose": "Graph visualization engine",
+    "Primary Use Case": "Auto-generate dependency graphs, state machines",
+    "InstallMethod": "winget",
+    "PackageName": "Graphviz.Graphviz"
+  },
+  {
+    "Category": "Documentation / Diagramming",
+    "Tool": "Mermaid CLI",
+    "Purpose": "Render Mermaid diagrams to PNG/SVG",
+    "Primary Use Case": "Embed architecture diagrams in docs as code",
+    "InstallMethod": "npm",
+    "PackageName": "@mermaid-js/mermaid-cli"
+  },
+  {
+    "Category": "Documentation / Diagramming",
+    "Tool": "Pandoc",
+    "Purpose": "Universal document converter",
+    "Primary Use Case": "Convert Markdown \u2194 Word \u2194 PDF \u2194 HTML for documentation",
+    "InstallMethod": "winget",
+    "PackageName": "JohnMacFarlane.Pandoc"
+  },
+  {
+    "Category": "Documentation / Diagramming",
+    "Tool": "PlantUML",
+    "Purpose": "Text-based UML diagramming",
+    "Primary Use Case": "Version-control sequence diagrams, class diagrams",
+    "InstallMethod": "winget",
+    "PackageName": "PlantUML.PlantUML"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "auto-py-to-exe",
+    "Purpose": "PyInstaller GUI wrapper",
+    "Primary Use Case": "Package Python scripts as standalone Windows executables",
+    "InstallMethod": "pip",
+    "PackageName": "auto-py-to-exe"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "certifi",
+    "Purpose": "Mozilla CA bundle for Python",
+    "Primary Use Case": "Secure HTTPS requests in Python applications",
+    "InstallMethod": "pip",
+    "PackageName": "certifi"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "charset-normalizer",
+    "Purpose": "Encoding detection library",
+    "Primary Use Case": "Handle text files with unknown/mixed encodings",
+    "InstallMethod": "pip",
+    "PackageName": "charset-normalizer"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "idna",
+    "Purpose": "Internationalized Domain Names support",
+    "Primary Use Case": "Process non-ASCII domain names in URLs",
+    "InstallMethod": "pip",
+    "PackageName": "idna"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "PyInstaller",
+    "Purpose": "Bundle Python apps into executables",
+    "Primary Use Case": "Distribute internal tools without Python dependency",
+    "InstallMethod": "pip",
+    "PackageName": "pyinstaller"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "PySide6",
+    "Purpose": "Python bindings for Qt6",
+    "Primary Use Case": "Build cross-platform desktop GUIs in Python",
+    "InstallMethod": "pip",
+    "PackageName": "PySide6"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "pywin32",
+    "Purpose": "Windows API access for Python",
+    "Primary Use Case": "Automate Windows tasks, interact with COM objects",
+    "InstallMethod": "pip",
+    "PackageName": "pywin32"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "Qt",
+    "Purpose": "Cross-platform application framework",
+    "Primary Use Case": "Native-looking desktop apps for Windows/Linux/macOS",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "Qt Creator",
+    "Purpose": "IDE for Qt development",
+    "Primary Use Case": "Design UIs with Qt Designer, debug C++/Python Qt apps",
+    "InstallMethod": "winget",
+    "PackageName": "TheQtCompany.QtCreator"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "requests",
+    "Purpose": "HTTP client library for Python",
+    "Primary Use Case": "REST API calls, web scraping, service integration",
+    "InstallMethod": "pip",
+    "PackageName": "requests"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "shiboken6",
+    "Purpose": "PySide6 binding generator",
+    "Primary Use Case": "Create Python bindings for custom C++ Qt widgets",
+    "InstallMethod": "pip",
+    "PackageName": "shiboken6"
+  },
+  {
+    "Category": "GUI / Desktop Development",
+    "Tool": "urllib3",
+    "Purpose": "HTTP client with connection pooling",
+    "Primary Use Case": "Low-level HTTP operations, retry logic, proxy support",
+    "InstallMethod": "pip",
+    "PackageName": "urllib3"
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Azure Monitor Agent",
+    "Purpose": "Collect telemetry to Azure Monitor",
+    "Primary Use Case": "Forward logs/metrics from VMs to Log Analytics",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Event Viewer",
+    "Purpose": "Windows event log viewer",
+    "Primary Use Case": "Troubleshoot system/app errors, audit security events",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Log Analytics Agent",
+    "Purpose": "Legacy OMS agent for Azure Monitor",
+    "Primary Use Case": "Collect custom logs from on-prem servers",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Log Parser",
+    "Purpose": "SQL-like query tool for log files",
+    "Primary Use Case": "Analyze IIS, Event Log, CSV logs with SQL syntax",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Log Parser Studio",
+    "Purpose": "GUI for Log Parser queries",
+    "Primary Use Case": "Build, save, share complex log analysis queries",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Logging",
+    "Purpose": "Python standard logging library",
+    "Primary Use Case": "Structured application logging with levels/handlers",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Logging"
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Performance Monitor",
+    "Purpose": "Windows performance counters",
+    "Primary Use Case": "Track CPU, memory, disk, network metrics in real-time",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "PSFramework",
+    "Purpose": "PowerShell development framework",
+    "Primary Use Case": "Standardized logging, validation, configuration for modules",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PSFramework"
+  },
+  {
+    "Category": "Logging / Observability",
+    "Tool": "Windows Performance Toolkit",
+    "Purpose": "Advanced performance analysis",
+    "Primary Use Case": "Capture/analyze ETL traces for deep performance tuning",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az PowerShell Module",
+    "Purpose": "Azure management via PowerShell",
+    "Primary Use Case": "Script resource deployment, automation runbooks",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Accounts",
+    "Purpose": "Azure authentication cmdlets",
+    "Primary Use Case": "Manage contexts, subscriptions, cloud environments",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Accounts"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Compute",
+    "Purpose": "Azure VM management cmdlets",
+    "Primary Use Case": "Provision, configure, snapshot virtual machines",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Compute"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.KeyVault",
+    "Purpose": "Key Vault operations via PowerShell",
+    "Primary Use Case": "Manage secrets, keys, certificates programmatically",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.KeyVault"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.ManagedServiceIdentity",
+    "Purpose": "Managed Identity cmdlets",
+    "Primary Use Case": "Assign/validate MI for Azure resources",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.ManagedServiceIdentity"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Monitor",
+    "Purpose": "Azure Monitor configuration",
+    "Primary Use Case": "Set up alerts, diagnostics, action groups",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Monitor"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Network",
+    "Purpose": "Networking resource management",
+    "Primary Use Case": "Configure VNets, NSGs, Load Balancers via script",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Network"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.OperationalInsights",
+    "Purpose": "Log Analytics workspace mgmt",
+    "Primary Use Case": "Query, export, configure workspace settings",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.OperationalInsights"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Resources",
+    "Purpose": "Resource Group/Template deployment",
+    "Primary Use Case": "Deploy ARM/Bicep templates, tag management",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Resources"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Security",
+    "Purpose": "Microsoft Defender for Cloud",
+    "Primary Use Case": "Configure policies, view secure score, remediate findings",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Security"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Az.Storage",
+    "Purpose": "Storage account management",
+    "Primary Use Case": "Create containers, generate SAS tokens, manage blobs",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Az.Storage"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Azure CLI",
+    "Purpose": "Cross-platform Azure management",
+    "Primary Use Case": "Script deployments, automate ops, integrate with CI/CD",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.AzureCLI"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Azure CLI Extensions",
+    "Purpose": "Add-on functionality for Azure CLI",
+    "Primary Use Case": "Enable ML, DevOps, Bicep, and other specialized commands",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "AzureAD PowerShell Module",
+    "Purpose": "Legacy Azure AD management",
+    "Primary Use Case": "Manage users, groups, licenses (migrating to Graph)",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "AzureAD"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Microsoft Graph",
+    "Purpose": "Unified API for M365/Azure AD",
+    "Primary Use Case": "Build apps integrating mail, calendar, users, teams",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Microsoft Graph Beta PowerShell SDK",
+    "Purpose": "Preview Graph features",
+    "Primary Use Case": "Test upcoming APIs before GA release",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Microsoft.Graph.Beta"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Microsoft Graph CLI",
+    "Purpose": "Graph API via command line",
+    "Primary Use Case": "Quick queries, automation without full SDK",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Microsoft Graph Explorer",
+    "Purpose": "Web-based Graph API tester",
+    "Primary Use Case": "Prototype queries, explore schema, test permissions",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Microsoft Graph PowerShell SDK",
+    "Purpose": "Full Graph automation",
+    "Primary Use Case": "Replace AzureAD/MSOnline modules with modern SDK",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Microsoft.Graph"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Microsoft Graph Security PowerShell Module",
+    "Purpose": "Security graph queries",
+    "Primary Use Case": "Aggregate alerts from Defender, Sentinel, third parties",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Microsoft.Graph.Security"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "MSOnline PowerShell Module",
+    "Purpose": "Legacy M365 management",
+    "Primary Use Case": "Deprecated; migrate to Microsoft Graph SDK",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "MSOnline"
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "MSAL Libraries",
+    "Purpose": "Modern auth token acquisition",
+    "Primary Use Case": "Implement OAuth2/OIDC flows in custom applications",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft / Azure / Identity",
+    "Tool": "Azure Identity Workload Federation Tools",
+    "Purpose": "OIDC federation setup",
+    "Primary Use Case": "Enable GitHub Actions/Azure DevOps auth without secrets",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft 365 / Collaboration",
+    "Tool": "Exchange Online Management",
+    "Purpose": "PowerShell for Exchange Online",
+    "Primary Use Case": "Manage mailboxes, transport rules, compliance policies",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "ExchangeOnlineManagement"
+  },
+  {
+    "Category": "Microsoft 365 / Collaboration",
+    "Tool": "Microsoft 365 Apps Admin Tools",
+    "Purpose": "Deployment/management utilities",
+    "Primary Use Case": "Configure Office updates, telemetry, policy templates",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft 365 / Collaboration",
+    "Tool": "Microsoft Teams PowerShell Module",
+    "Purpose": "Automate Teams administration",
+    "Primary Use Case": "Create teams, manage members, configure policies",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "MicrosoftTeams"
+  },
+  {
+    "Category": "Microsoft 365 / Collaboration",
+    "Tool": "OneDrive Sync Client",
+    "Purpose": "File sync for OneDrive/SharePoint",
+    "Primary Use Case": "Local cache of cloud files, offline access, versioning",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "Microsoft 365 / Collaboration",
+    "Tool": "PnP PowerShell",
+    "Purpose": "SharePoint/Teams provisioning",
+    "Primary Use Case": "Script site creation, list provisioning, taxonomy mgmt",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PnP.PowerShell"
+  },
+  {
+    "Category": "Microsoft 365 / Collaboration",
+    "Tool": "SharePoint Online Management Shell",
+    "Purpose": "SPO administration cmdlets",
+    "Primary Use Case": "Manage site collections, permissions, features",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Advanced IP Scanner",
+    "Purpose": "Fast network scanner",
+    "Primary Use Case": "Discover devices, access shares, wake-on-LAN",
+    "InstallMethod": "winget",
+    "PackageName": "Famatech.AdvancedIPScanner"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Angry IP Scanner",
+    "Purpose": "Cross-platform IP/port scanner",
+    "Primary Use Case": "Audit network ranges, identify open services",
+    "InstallMethod": "winget",
+    "PackageName": "angryziber.AngryIPScanner"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Microsoft Remote Desktop",
+    "Purpose": "RDP client for Windows/macOS",
+    "Primary Use Case": "Connect to Azure VMs, on-prem servers, jump boxes",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.RemoteDesktopClient"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "MobaXterm",
+    "Purpose": "Enhanced terminal for Windows",
+    "Primary Use Case": "SSH, RDP, VNC, X11 forwarding in one interface",
+    "InstallMethod": "winget",
+    "PackageName": "Mobatek.MobaXterm"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Nmap",
+    "Purpose": "Network discovery & security auditing",
+    "Primary Use Case": "Port scanning, service detection, vulnerability assessment",
+    "InstallMethod": "winget",
+    "PackageName": "Insecure.Nmap"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Npcap",
+    "Purpose": "Packet capture driver for Windows",
+    "Primary Use Case": "Enable Wireshark/tcpdump capture on Windows interfaces",
+    "InstallMethod": "winget",
+    "PackageName": "Insecure.Npcap"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "OpenVPN",
+    "Purpose": "SSL-based VPN client",
+    "Primary Use Case": "Connect to corporate/OpenVPN-compatible gateways",
+    "InstallMethod": "winget",
+    "PackageName": "OpenVPNTechnologies.OpenVPN"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "PuTTY",
+    "Purpose": "SSH/Telnet/Serial client",
+    "Primary Use Case": "Remote Linux server access, network device management",
+    "InstallMethod": "winget",
+    "PackageName": "PuTTY.PuTTY"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "PuTTYgen",
+    "Purpose": "SSH key generation utility",
+    "Primary Use Case": "Create RSA/ED25519 keys for secure authentication",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Remote Desktop Connection Manager",
+    "Purpose": "Manage multiple RDP sessions",
+    "Primary Use Case": "Organize connections to dev/test/prod environments",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Sysinternals Suite",
+    "Purpose": "Advanced Windows utilities",
+    "Primary Use Case": "Process exploration, autoruns, file/registry monitoring",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.Sysinternals"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Tftpd64",
+    "Purpose": "TFTP/SSH/SCP/Syslog server",
+    "Primary Use Case": "Network boot, config backup for switches/routers",
+    "InstallMethod": "winget",
+    "PackageName": "PhJounin.Tftpd64"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "WinSCP",
+    "Purpose": "SFTP/SCP/FTP client",
+    "Primary Use Case": "Secure file transfer to Linux servers, Azure Blob via SFTP",
+    "InstallMethod": "winget",
+    "PackageName": "WinSCP.WinSCP"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "WireGuard",
+    "Purpose": "Modern VPN protocol",
+    "Primary Use Case": "Lightweight site-to-site or client-to-site connectivity",
+    "InstallMethod": "winget",
+    "PackageName": "WireGuard.WireGuard"
+  },
+  {
+    "Category": "Networking / NetAdmin Tools",
+    "Tool": "Wireshark",
+    "Purpose": "Protocol analyzer",
+    "Primary Use Case": "Deep packet inspection, troubleshoot network issues",
+    "InstallMethod": "winget",
+    "PackageName": "WiresharkFoundation.Wireshark"
+  },
+  {
+    "Category": "Networking PowerShell Modules",
+    "Tool": "DnsClient",
+    "Purpose": "DNS query/resolution cmdlets",
+    "Primary Use Case": "Test DNS records, troubleshoot name resolution",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Networking PowerShell Modules",
+    "Tool": "ImportExcel",
+    "Purpose": "Read/write Excel files without Office",
+    "Primary Use Case": "Generate reports, consume data exports in scripts",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "ImportExcel"
+  },
+  {
+    "Category": "Networking PowerShell Modules",
+    "Tool": "NetTCPIP",
+    "Purpose": "TCP/IP stack configuration",
+    "Primary Use Case": "Manage IP addresses, routes, firewall rules via PowerShell",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Networking PowerShell Modules",
+    "Tool": "Posh-SSH",
+    "Purpose": "SSH/SFTP cmdlets for PowerShell",
+    "Primary Use Case": "Automate Linux server management from Windows",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Posh-SSH"
+  },
+  {
+    "Category": "Networking PowerShell Modules",
+    "Tool": "PSnmap",
+    "Purpose": "PowerShell wrapper for Nmap",
+    "Primary Use Case": "Integrate network scanning into PowerShell workflows",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PSnmap"
+  },
+  {
+    "Category": "PowerShell Core Modules",
+    "Tool": "Microsoft.PowerShell.SecretManagement",
+    "Purpose": "Unified secrets API",
+    "Primary Use Case": "Abstract secret storage (Vault, KeePass, Azure Key Vault)",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Microsoft.PowerShell.SecretManagement"
+  },
+  {
+    "Category": "PowerShell Core Modules",
+    "Tool": "Microsoft.PowerShell.SecretStore",
+    "Purpose": "Local encrypted secret store",
+    "Primary Use Case": "Securely store credentials for automation scripts",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Microsoft.PowerShell.SecretStore"
+  },
+  {
+    "Category": "PowerShell Core Modules",
+    "Tool": "PackageManagement",
+    "Purpose": "Unified package manager interface",
+    "Primary Use Case": "Install modules from PowerShellGet, NuGet, Chocolatey",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PackageManagement"
+  },
+  {
+    "Category": "PowerShell Core Modules",
+    "Tool": "PowerShellGet",
+    "Purpose": "Module discovery/installation",
+    "Primary Use Case": "Publish, find, update PowerShell modules from galleries",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PowerShellGet"
+  },
+  {
+    "Category": "PowerShell Core Modules",
+    "Tool": "PSReadLine",
+    "Purpose": "Enhanced command-line editing",
+    "Primary Use Case": "History search, syntax highlighting, predictive typing",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PSReadLine"
+  },
+  {
+    "Category": "PowerShell Core Modules",
+    "Tool": "ThreadJob",
+    "Purpose": "Run background jobs in PowerShell",
+    "Primary Use Case": "Parallel execution without blocking the main session",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "ThreadJob"
+  },
+  {
+    "Category": "PowerShell Productivity Modules",
+    "Tool": "oh-my-posh",
+    "Purpose": "Customizable prompt engine",
+    "Primary Use Case": "Show Git status, Azure context, execution time in prompt",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "oh-my-posh"
+  },
+  {
+    "Category": "PowerShell Productivity Modules",
+    "Tool": "posh-git",
+    "Purpose": "Git status/commands in prompt",
+    "Primary Use Case": "Visual branch info, stash count, inline Git operations",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "posh-git"
+  },
+  {
+    "Category": "PowerShell Productivity Modules",
+    "Tool": "Terminal-Icons",
+    "Purpose": "File/folder icons in PowerShell",
+    "Primary Use Case": "Visual directory listings with file-type icons",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "Terminal-Icons"
+  },
+  {
+    "Category": "PowerShell Productivity Modules",
+    "Tool": "z",
+    "Purpose": "Directory jumping via frequency",
+    "Primary Use Case": "Quickly navigate to frequently used paths with `z <partial>`",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "z"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "ActiveDirectory Module",
+    "Purpose": "On-prem AD management cmdlets",
+    "Primary Use Case": "Manage users, groups, OUs, GPOs in hybrid environments",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "ADAudit",
+    "Purpose": "Active Directory change auditing",
+    "Primary Use Case": "Track permission changes, account modifications, logon events",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Bitwarden",
+    "Purpose": "Open-source password manager",
+    "Primary Use Case": "Secure credential storage, team sharing, CLI integration",
+    "InstallMethod": "winget",
+    "PackageName": "Bitwarden.Bitwarden"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "BloodHound",
+    "Purpose": "AD attack path mapping",
+    "Primary Use Case": "Visualize privilege escalation paths, identify risky permissions",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "DSInternals",
+    "Purpose": "AD security assessment framework",
+    "Primary Use Case": "Audit password policies, detect weak hashes, test replication",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "DSInternals"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Gpg4win",
+    "Purpose": "GPG encryption for Windows",
+    "Primary Use Case": "Sign/encrypt emails, verify software releases, secure file transfer",
+    "InstallMethod": "winget",
+    "PackageName": "GnuPG.Gpg4win"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "GroupPolicy Module",
+    "Purpose": "GPO management via PowerShell",
+    "Primary Use Case": "Script policy deployment, backup/restore GPOs, reporting",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "KeePassXC",
+    "Purpose": "Local password database",
+    "Primary Use Case": "Offline credential storage, TOTP, browser integration",
+    "InstallMethod": "winget",
+    "PackageName": "KeePassXCTeam.KeePassXC"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Microsoft Defender for Endpoint Tools",
+    "Purpose": "EDR investigation utilities",
+    "Primary Use Case": "Hunt threats, isolate devices, collect forensic data",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Microsoft Security Compliance Toolkit",
+    "Purpose": "Security baseline management",
+    "Primary Use Case": "Deploy, compare, audit Windows security configurations",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Nmap NSE Scripts",
+    "Purpose": "Nmap scripting engine extensions",
+    "Primary Use Case": "Automate vulnerability checks, custom service detection",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "OpenSSL",
+    "Purpose": "Cryptography & SSL/TLS toolkit",
+    "Primary Use Case": "Generate certificates, test TLS configurations, encrypt data",
+    "InstallMethod": "winget",
+    "PackageName": "ShiningLight.OpenSSL"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "PSDiscoveryProtocol",
+    "Purpose": "Discover network devices via CDP/LLDP",
+    "Primary Use Case": "Map network topology, identify switch/port connections",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PSDiscoveryProtocol"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "PSScriptAnalyzer",
+    "Purpose": "PowerShell static analysis",
+    "Primary Use Case": "Enforce coding standards, detect security issues in scripts",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PSScriptAnalyzer"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "PSWindowsUpdate",
+    "Purpose": "Manage Windows Updates via PowerShell",
+    "Primary Use Case": "Script patching, approve/decline updates, report compliance",
+    "InstallMethod": "PowerShellGallery",
+    "PackageName": "PSWindowsUpdate"
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "SharpHound",
+    "Purpose": "BloodHound data collector",
+    "Primary Use Case": "Gather AD data for attack path analysis (C# collector)",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Windows Security Baselines",
+    "Purpose": "Microsoft-recommended security configs",
+    "Primary Use Case": "Harden OS deployments, meet compliance requirements",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Security / Assessment / Discovery",
+    "Tool": "Wireshark OUI Database",
+    "Purpose": "Manufacturer lookup for MAC addresses",
+    "Primary Use Case": "Identify device vendors during network forensics",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "AzCopy",
+    "Purpose": "High-performance Azure data transfer",
+    "Primary Use Case": "Migrate blobs/files to/from Azure Storage at scale",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.Azure.AZCopy.10"
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "OneDrive",
+    "Purpose": "Cloud file sync & sharing",
+    "Primary Use Case": "Personal/team file access, version history, sharing links",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.OneDrive"
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "rclone",
+    "Purpose": "Cloud storage sync utility",
+    "Primary Use Case": "Sync between Azure Blob, S3, GCS, local, SFTP with encryption",
+    "InstallMethod": "winget",
+    "PackageName": "Rclone.Rclone"
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "robocopy",
+    "Purpose": "Robust file copy utility",
+    "Primary Use Case": "Mirror directories, resume interrupted transfers, ACL preservation",
+    "InstallMethod": "manual_or_builtin",
+    "PackageName": ""
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "SharePoint Migration Tool",
+    "Purpose": "Migrate to SharePoint Online",
+    "Primary Use Case": "Move file shares, SharePoint on-prem to M365 with metadata",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.SharePointMigrationTool"
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "Storage Explorer",
+    "Purpose": "GUI for Azure Storage management",
+    "Primary Use Case": "Browse blobs, queues, tables; generate SAS; manage CORS",
+    "InstallMethod": "winget",
+    "PackageName": "Microsoft.Azure.StorageExplorer"
+  },
+  {
+    "Category": "Storage / Migration / Sync",
+    "Tool": "WinSCP",
+    "Purpose": "SFTP/SCP/FTP client",
+    "Primary Use Case": "Secure transfer to Linux servers, Azure Blob via SFTP gateway",
+    "InstallMethod": "winget",
+    "PackageName": "WinSCP.WinSCP"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "Autoruns",
+    "Purpose": "Startup program manager",
+    "Primary Use Case": "Audit auto-start locations, disable malicious persistence",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "BgInfo",
+    "Purpose": "Desktop background system info",
+    "Primary Use Case": "Display hostname, IP, OS version on remote server desktops",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "CPU-Z",
+    "Purpose": "CPU/memory hardware details",
+    "Primary Use Case": "Verify core count, clock speed, RAM timings for tuning",
+    "InstallMethod": "winget",
+    "PackageName": "CPUID.CPU-Z"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "CrystalDiskInfo",
+    "Purpose": "S.M.A.R.T. disk health monitoring",
+    "Primary Use Case": "Predict drive failures, monitor temperature, alert on degradation",
+    "InstallMethod": "winget",
+    "PackageName": "CrystalDewWorld.CrystalDiskInfo"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "CrystalDiskMark",
+    "Purpose": "Storage performance benchmark",
+    "Primary Use Case": "Measure sequential/random read/write for SSD/NVMe tuning",
+    "InstallMethod": "winget",
+    "PackageName": "CrystalDewWorld.CrystalDiskMark"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "GPU-Z",
+    "Purpose": "Graphics card information",
+    "Primary Use Case": "Verify GPU model, driver, clock speeds for ML/rendering workloads",
+    "InstallMethod": "winget",
+    "PackageName": "TechPowerUp.GPU-Z"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "HWiNFO",
+    "Purpose": "Comprehensive hardware monitoring",
+    "Primary Use Case": "Real-time sensor data, logging, alerting for system tuning",
+    "InstallMethod": "winget",
+    "PackageName": "REALiX.HWiNFO"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "MSI Afterburner",
+    "Purpose": "GPU overclocking & monitoring",
+    "Primary Use Case": "Tune GPU clocks/voltage, monitor temps, record performance",
+    "InstallMethod": "winget",
+    "PackageName": "Guru3D.Afterburner"
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "Process Explorer",
+    "Purpose": "Advanced task manager",
+    "Primary Use Case": "Inspect handles, DLLs, CPU usage, kill stubborn processes",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "Process Monitor",
+    "Purpose": "Real-time file/registry monitoring",
+    "Primary Use Case": "Debug app installs, troubleshoot permission issues, audit access",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "RAMMap",
+    "Purpose": "Physical memory usage analyzer",
+    "Primary Use Case": "Identify memory leaks, optimize standby list, clear caches",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "System Diagnostics / Performance",
+    "Tool": "TCPView",
+    "Purpose": "Active TCP/UDP endpoint viewer",
+    "Primary Use Case": "Monitor network connections by process, close unwanted sockets",
+    "InstallMethod": "fuzzy_package_search",
+    "PackageName": ""
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Azure Account",
+    "Purpose": "Azure authentication in VS Code",
+    "Primary Use Case": "Sign in once to access resources across Azure extensions",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-vscode.azure-account"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Azure CLI Tools",
+    "Purpose": "IntelliSense for Azure CLI commands",
+    "Primary Use Case": "Autocomplete, syntax help, parameter suggestions for `az`",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-vscode.azurecli"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Azure Resources",
+    "Purpose": "Resource tree view in Explorer",
+    "Primary Use Case": "Browse, filter, and manage Azure resources without leaving editor",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-azuretools.vscode-azureresourcegroups"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Dev Containers",
+    "Purpose": "Develop inside Docker containers",
+    "Primary Use Case": "Reproducible dev environments with pre-installed tooling",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-vscode-remote.remote-containers"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Docker",
+    "Purpose": "Dockerfile/compose.yml support",
+    "Primary Use Case": "Build, run, debug containers with integrated terminal",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-azuretools.vscode-docker"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "GitLens",
+    "Purpose": "Git supercharged",
+    "Primary Use Case": "Blame annotations, history navigation, code authorship insights",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "eamodio.gitlens"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "JSON Tools",
+    "Purpose": "JSON formatting/validation",
+    "Primary Use Case": "Pretty-print, minify, schema validation for config files",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "eriklynd.json-tools"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Jupyter",
+    "Purpose": "Notebook support in VS Code",
+    "Primary Use Case": "Interactive Python/R data science, model experimentation",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-toolsai.jupyter"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Kubernetes",
+    "Purpose": "K8s resource management",
+    "Primary Use Case": "View clusters, edit manifests, view logs, port-forward",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-kubernetes-tools.vscode-kubernetes-tools"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Markdown All in One",
+    "Purpose": "Enhanced Markdown editing",
+    "Primary Use Case": "Table of contents, preview, keyboard shortcuts, math support",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "yzhang.markdown-all-in-one"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "PowerShell",
+    "Purpose": "PowerShell language support",
+    "Primary Use Case": "Debugging, IntelliSense, script analysis, integrated terminal",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-vscode.PowerShell"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Pylance",
+    "Purpose": "High-performance Python language server",
+    "Primary Use Case": "Type checking, auto-imports, refactoring, docstring hints",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-python.vscode-pylance"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Python",
+    "Purpose": "Python development support",
+    "Primary Use Case": "Debugging, testing, environment management, Jupyter integration",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-python.python"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Remote - SSH",
+    "Purpose": "Edit code on remote machines",
+    "Primary Use Case": "Develop directly on Azure VMs, Linux servers, jump hosts",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-vscode-remote.remote-ssh"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Remote - WSL",
+    "Purpose": "Develop in WSL environment",
+    "Primary Use Case": "Use Linux toolchain from Windows VS Code UI",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-vscode-remote.remote-wsl"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "REST Client",
+    "Purpose": "HTTP request testing in .http files",
+    "Primary Use Case": "Test APIs without leaving editor, version-control requests",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "humao.rest-client"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Terraform",
+    "Purpose": "HCL language support",
+    "Primary Use Case": "Syntax highlighting, validation, IntelliSense for .tf files",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "HashiCorp.terraform"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "YAML",
+    "Purpose": "YAML language support",
+    "Primary Use Case": "Schema validation, autocomplete for ARM/Bicep/K8s configs",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "redhat.vscode-yaml"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Bicep",
+    "Purpose": "Bicep IaC language support",
+    "Primary Use Case": "IntelliSense, validation, deployment for .bicep files",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-azuretools.vscode-bicep"
+  },
+  {
+    "Category": "VS Code Extensions",
+    "Tool": "Azure Developer CLI",
+    "Purpose": "`azd` workflow integration",
+    "Primary Use Case": "Scaffold, build, deploy full-stack apps from VS Code",
+    "InstallMethod": "VSCodeExtension",
+    "PackageName": "ms-azuretools.azure-dev"
+  }
+]
